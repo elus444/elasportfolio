@@ -1,0 +1,138 @@
+{
+  "contact": {
+    "phone": "+251 98 363 2596",
+    "email": "jemalelham2@gmail.com",
+    "github": "https://github.com/elus444",
+    "openToRemote": "Worldwide"
+  },
+  "summary": "Full-stack engineer with 1+ years of production experience across Python (FastAPI), Node.js, React/TypeScript, and SQL/NoSQL databases, building both traditional web applications and AI-powered automation systems end to end. Ships REST APIs, real-time backends, and SPA frontends alongside multi-agent AI workflows (LangGraph, LangChain, RAG) that connect to third-party platforms and cut manual effort at scale. Comfortable owning a feature or system from design through deployment, testing, and monitoring, whether it's a microservices backend, a real-time chat platform, or an autonomous AI agent.",
+  "skills": {
+    "Backend": [
+      "Python",
+      "FastAPI",
+      "Node.js",
+      "Express",
+      "REST API Design",
+      "SQLAlchemy",
+      "Celery",
+      "Stripe"
+    ],
+    "Frontend": [
+      "React",
+      "TypeScript",
+      "Next.js",
+      "State Management",
+      "Routing",
+      "Async/API Integration"
+    ],
+    "AI & Agent Orchestration": [
+      "LangGraph",
+      "LangChain",
+      "RAG",
+      "Multi-Agent Systems",
+      "Structured Outputs",
+      "n8n"
+    ],
+    "AI Model APIs & Vector Search": ["Anthropic Claude API", "OpenAI API", "FAISS", "pgvector"],
+    "Databases & Cloud": ["PostgreSQL", "MySQL", "MongoDB", "Redis", "AWS (S3)"],
+    "DevOps & Testing": [
+      "Docker",
+      "Kubernetes",
+      "CI/CD (GitHub Actions)",
+      "Git",
+      "Pytest",
+      "Jest",
+      "Playwright"
+    ]
+  },
+  "experience": [
+    {
+      "role": "Full-Stack Engineer",
+      "organization": "iCog Labs (Remote)",
+      "dates": "Feb 2026 – Sep 2026",
+      "highlights": [
+        "Owned features end to end across a FastAPI backend, PostgreSQL schema, and React/TypeScript frontend, designing and building multi-agent AI workflows (LangGraph, RAG) that cut task execution time 40% and manual workflow effort 35%.",
+        "Built integrations connecting AI agents to REST APIs and automation platforms, serving 100+ users at 20K+ requests/day, and deployed 8 microservices on Kubernetes (50K+ daily requests) with a Stripe payment integration generating $40K+ MRR.",
+        "Strengthened API security and role-based access control (JWT handling, injection protections, rate limiting), and mentored 2 junior engineers on both microservices and agent-system architecture."
+      ]
+    },
+    {
+      "role": "Full-Stack Development Intern",
+      "organization": "Information Network Security Agency (INSA)",
+      "dates": "Aug 2025 – Feb 2026",
+      "highlights": [
+        "Shipped 20+ production REST API endpoints (FastAPI, PostgreSQL, SQLAlchemy), writing database migrations and cutting median latency 30% through query optimization.",
+        "Architected async, event-driven backends with Celery, RabbitMQ, and webhooks to support automated background processing and live updates.",
+        "Built and deployed React/Next.js applications with automated tests (Pytest, Playwright, Vitest) and manual verification before every release."
+      ]
+    }
+  ],
+  "education": {
+    "degree": "B.Sc. Computer Science",
+    "institution": "Addis Ababa University",
+    "dates": "Sep 2021 – Jun 2026"
+  },
+  "projects": [
+    {
+      "id": "deepscope",
+      "title": "DeepScope: AI-Powered Document Research Platform",
+      "demo": "https://deepscope-elham7.vercel.app",
+      "repository": "https://github.com/elus444/DeepScope",
+      "highlights": [
+        "Built a 4-agent LangGraph RAG pipeline (research, summarize, critique, edit) with a dedicated validation and quality-control stage, plus document ingestion and structured extraction across 4 formats (PDF, DOCX, HTML, TXT).",
+        "Implemented FAISS embedding-based semantic search and session-based memory for multi-turn context, with a Python/FastAPI backend and Next.js/TypeScript frontend."
+      ],
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Next.js",
+        "TypeScript",
+        "LangGraph",
+        "Anthropic Claude API",
+        "OpenAI API",
+        "FAISS"
+      ]
+    },
+    {
+      "id": "creatoros",
+      "title": "Creator OS: AI Content Automation Platform",
+      "demo": "https://frontend-production-f9eb39ce.up.railway.app",
+      "repository": "https://github.com/elus444/creatoros",
+      "highlights": [
+        "Automated an end-to-end content pipeline (trend research, video generation, publishing), turning a multi-step manual process into a single triggered workflow orchestrated with n8n.",
+        "Built a secure automation API with idempotent jobs, webhook events, and third-party integrations, backed by a 170+ test suite (Pytest) covering auth and concurrency."
+      ],
+      "stack": [
+        "FastAPI",
+        "Python",
+        "Next.js",
+        "PostgreSQL",
+        "Redis",
+        "Docker",
+        "n8n",
+        "Google OAuth2"
+      ]
+    },
+    {
+      "id": "conversa",
+      "title": "Conversa: Real-Time Chat Application",
+      "demo": "https://conversa-elham.pages.dev",
+      "repository": "https://github.com/elus444/conversa",
+      "highlights": [
+        "Built a production-grade real-time messaging backend (Node.js, Express, MongoDB, Socket.IO) with 24 REST endpoints and 10+ live events, integrating a Google Gemini AI chatbot with token-by-token streaming.",
+        "Integrated direct browser-to-S3 image uploads via pre-signed URLs and OTP/bcrypt authentication with server-enforced user blocking."
+      ],
+      "stack": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Socket.IO",
+        "AWS S3",
+        "JWT",
+        "Docker"
+      ]
+    }
+  ]
+}

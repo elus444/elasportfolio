@@ -1,0 +1,119 @@
+{
+  "name": "Elham Jemal",
+  "initials": "EJ",
+  "role": "Full-Stack Engineer & AI Automation",
+  "footerRole": "Full-Stack Web & AI Automation",
+  "location": "Addis Ababa, Ethiopia",
+  "heroKicker": "Hello, I'm",
+  "heroIntro": "I ship resilient FastAPI backends, React and TypeScript interfaces, and multi-agent LangGraph workflows that cut manual effort at scale.",
+  "avatar": {
+    "src": "/images/elham-jemal.jpg",
+    "alt": "Portrait of Elham Jemal"
+  },
+  "heroSkills": ["FastAPI", "TypeScript", "Next.js"],
+  "metrics": [
+    { "value": "1+", "label": "Years Production Exp", "icon": "bolt" },
+    { "value": "20K+", "label": "Daily Agent Requests", "icon": "hub" },
+    { "value": "50K+", "label": "K8s Microservice Req/Day", "icon": "deployed_code" },
+    { "value": "$40K+", "label": "MRR Stripe Systems", "icon": "payments" }
+  ],
+  "projectsHeading": "Selected Projects",
+  "projectsPrompt": "Ask AI About Projects",
+  "projects": [
+    {
+      "id": "deepscope",
+      "name": "DeepScope",
+      "category": "AI Document Research",
+      "detailCategory": "AI Document Research Platform",
+      "description": "4-agent LangGraph RAG pipeline with FAISS semantic search, session memory, and extraction across PDF, DOCX, HTML, and TXT.",
+      "detailDescription": "Built a 4-agent LangGraph RAG pipeline (research, summarize, critique, edit) with a dedicated validation stage, FAISS semantic search, and structured extraction across PDF, DOCX, HTML, and TXT.",
+      "cardSkills": ["LangGraph", "FastAPI", "Next.js"],
+      "stack": ["Python", "FastAPI", "Next.js", "TypeScript", "LangGraph", "Claude API", "FAISS"],
+      "repository": "https://github.com/elus444/DeepScope"
+    },
+    {
+      "id": "creatoros",
+      "name": "Creator OS",
+      "category": "AI Content Automation",
+      "detailCategory": "AI Content Automation Platform",
+      "description": "End-to-end trend research, video generation, and publishing workflow orchestrated via n8n with idempotent jobs and 170+ Pytest specs.",
+      "detailDescription": "Automated an end-to-end content pipeline (trend research, video generation, publishing) orchestrated with n8n, idempotent API jobs, webhook events, and a 170+ Pytest suite.",
+      "cardSkills": ["n8n", "PostgreSQL", "Redis"],
+      "stack": ["FastAPI", "Python", "Next.js", "PostgreSQL", "Redis", "Docker", "n8n"],
+      "repository": "https://github.com/elus444/creatoros"
+    },
+    {
+      "id": "conversa",
+      "name": "Conversa",
+      "category": "Real-Time AI Chat",
+      "detailCategory": "Real-Time AI Chat Application",
+      "description": "Production messaging backend with 24 REST endpoints, Socket.IO live events, Gemini token streaming, and pre-signed S3 uploads.",
+      "detailDescription": "Built a production real-time messaging backend with 24 REST endpoints and 10+ live Socket.IO events, Google Gemini token-by-token streaming, and direct browser-to-S3 pre-signed uploads.",
+      "cardSkills": ["Node.js", "Socket.IO", "AWS S3"],
+      "stack": ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Socket.IO", "AWS S3"],
+      "repository": "https://github.com/elus444/conversa"
+    }
+  ],
+  "skillsHeading": "Tools & Technologies",
+  "skills": [
+    "FastAPI",
+    "TypeScript",
+    "Next.js",
+    "LangGraph",
+    "PostgreSQL",
+    "Kubernetes",
+    "Claude / GPT",
+    "AWS Cloud",
+    "Python",
+    "React",
+    "Docker",
+    "Redis"
+  ],
+  "aboutHeading": "About Me",
+  "about": "I'm a Full-Stack Engineer and Addis Ababa University Computer Science graduate (2026) with production experience at iCog Labs and INSA. I own features end to end—from PostgreSQL schemas and FastAPI microservices to React/TypeScript frontends and autonomous multi-agent systems.",
+  "processHeading": "My Engineering Process",
+  "process": [
+    {
+      "name": "Discover",
+      "description": "Map bottlenecks, data sources, and user goals.",
+      "icon": "search"
+    },
+    {
+      "name": "Architect",
+      "description": "Design schemas, REST contracts, and agent graphs.",
+      "icon": "account_tree"
+    },
+    {
+      "name": "Build",
+      "description": "Ship FastAPI services, React UI, and RAG pipelines.",
+      "icon": "code"
+    },
+    {
+      "name": "Automate",
+      "description": "Add Pytest, Playwright, Celery queues, and CI/CD.",
+      "icon": "verified"
+    },
+    {
+      "name": "Deploy",
+      "description": "Scale via Docker, Kubernetes, and live monitoring.",
+      "icon": "rocket_launch"
+    }
+  ],
+  "experienceQuote": "“At iCog Labs, I built multi-agent LangGraph workflows that cut task execution time 40% and deployed 8 Kubernetes microservices handling 50K+ daily requests.”",
+  "experienceAttribution": "iCog Labs (Remote) • Feb 2026 – Sep 2026",
+  "contactHeading": "Let's Build Something Impactful",
+  "availability": "Open to remote full-stack and AI engineering roles worldwide.",
+  "contactButton": "Get In Touch",
+  "contact": {
+    "email": "jemalelham2@gmail.com",
+    "location": "Addis Ababa, Ethiopia",
+    "github": "https://github.com/elus444"
+  },
+  "chat": {
+    "title": "Elham's AI Assistant",
+    "subtitle": "Experience & Projects Guide",
+    "greeting": "Hi! I'm Elham's portfolio AI. Choose a prompt below or ask anything about my experience at iCog Labs, INSA, or my AI systems.",
+    "starterPrompts": ["Ask about me", "Explore my projects", "Contact me"],
+    "inputPlaceholder": "Ask about FastAPI, LangGraph, or availability..."
+  }
+}
